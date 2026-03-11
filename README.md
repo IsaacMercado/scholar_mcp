@@ -6,7 +6,7 @@ uv run scholar-mcp
 
 Run it directly from GitHub with uvx:
 
-uvx --from git+https://github.com/<owner>/<repo> scholar-mcp
+uvx --from git+https://github.com/IsaacMercado/scholar_mcp scholar-mcp
 
 Available tools:
 
