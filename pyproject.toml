@@ -15,7 +15,6 @@ dependencies = [
 
 [project.scripts]
 scholar-mcp = "scholar_mcp.__main__:main"
-scholar-mcp-scraper = "scholar_mcp.scraper:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
